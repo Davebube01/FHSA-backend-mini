@@ -1,0 +1,7 @@
+CRITICAL ERROR IN create_booking: can't compare offset-naive and offset-aware datetimes
+Traceback (most recent call last):
+  File "C:\Users\CHIMDIEBUBE.A_SYDANI\Desktop\FHSA\backend\app\crud.py", line 286, in create_booking
+    if req_start <= b_end and req_end >= b_start:
+       ^^^^^^^^^^^^^^^^^^
+TypeError: can't compare offset-naive and offset-aware datetimes
+
